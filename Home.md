@@ -1,0 +1,1 @@
+Welcome to the freehero wiki谢谢你的来访！
